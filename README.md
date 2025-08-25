@@ -1,1 +1,1 @@
-## Deploying RAG Application using AWS
+# Deploy RAG application using AWS
